@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mentor Signup</title>
+    <link rel="stylesheet" href="public/style.css">
+</head>
+<body class="form-page">
+
+<form class="form glass mentor pop"
+      action="/mentor/signup"
+      method="POST"
+      onsubmit="return validateSignup('mentor')">
+
+    <h2>🧑‍🏫 Mentor Sign Up</h2>
+
+    <input name="name"
+           placeholder="Full Name" required>
+
+    <input name="email" type="email"
+           placeholder="Email Address" required>
+
+    <input name="expertise"
+           placeholder="Area of Expertise" required>
+
+    <input id="experience" name="experience"
+           type="number"
+           placeholder="Years of Experience" required>
+
+    <input name="company"
+           placeholder="Previously Worked At" required>
+
+    <input id="password" name="password"
+           type="password"
+           placeholder="Password" required>
+
+    <input id="confirm"
+           type="password"
+           placeholder="Confirm Password" required>
+
+    <button type="submit">Create Mentor Account</button>
+
+    <a href="index.html">← Back to Home</a>
+</form>
+
+<script src="public/validation.js"></script>
+</body>
+</html>

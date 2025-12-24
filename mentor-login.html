@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mentor Login</title>
+    <link rel="stylesheet" href="public/style.css">
+</head>
+<body class="form-page">
+
+<form class="form glass mentor slide"
+      action="/mentor/login"
+      method="POST"
+      onsubmit="return validateLogin()">
+
+    <h2>🧑‍🏫 Mentor Login</h2>
+
+    <input id="email" name="email" type="email"
+           placeholder="Email Address" required>
+
+    <input id="password" name="password" type="password"
+           placeholder="Password" required>
+
+    <button type="submit">Login</button>
+
+    <a href="index.html">← Back to Home</a>
+</form>
+
+<script src="public/validation.js"></script>
+</body>
+</html>
